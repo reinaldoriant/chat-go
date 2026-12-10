@@ -1,6 +1,6 @@
 [tools]
 go = "latest"
 
-[tasks.dev]
+[tasks.test]
 description = "Run Chat Go Project"
 run = "go run main.go"
