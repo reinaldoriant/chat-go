@@ -1,6 +1,10 @@
 [tools]
-go = "latest"
+go = "1.27.4"
 
-[tasks.test]
+[tasks.build]
+description = "Build Chat Go Project"
+run = "go build -o ./build ./cmd/chat-go" 
+
+[tasks.run]
 description = "Run Chat Go Project"
-run = "go run main.go"
+run = "go run ./cmd/chat-go"
